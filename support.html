@@ -3,29 +3,218 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Help and contact for the Lockstep app for iPhone and Android."
+    />
     <title>Lockstep Support</title>
     <style>
-      :root { color-scheme: light dark; }
-      body { font-family: -apple-system, system-ui, "Helvetica Neue", Arial, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; }
-      h1 { margin-bottom: 0.25rem; }
-      h2 { margin-top: 2rem; }
-      a { color: #b8400f; }
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --text: #1c1c1e;
+        --muted: #565a60;
+        --rule: #d9dbe0;
+        --link: #a83f00;
+        --focus: #a83f00;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121214;
+          --text: #ececee;
+          --muted: #a9adb4;
+          --rule: #34363b;
+          --link: #ff9d57;
+          --focus: #ff9d57;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 1.5rem 1rem 3rem;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.75rem;
+        line-height: 1.2;
+      }
+      h2 {
+        margin: 2rem 0 0.5rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--rule);
+        font-size: 1.25rem;
+        line-height: 1.3;
+      }
+      p,
+      ul {
+        margin: 0 0 1rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+      .meta {
+        margin: 0 0 1.5rem;
+        color: var(--muted);
+      }
+      nav ul {
+        list-style: none;
+        padding: 0;
+        columns: 14rem;
+      }
+      nav li {
+        margin-bottom: 0.25rem;
+        break-inside: avoid;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 0.15em;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--focus);
+        outline-offset: 2px;
+        border-radius: 2px;
+      }
+      h2:target {
+        scroll-margin-top: 1rem;
+      }
+      @media print {
+        :root {
+          --bg: #ffffff;
+          --text: #000000;
+          --muted: #333333;
+          --link: #000000;
+        }
+      }
     </style>
   </head>
   <body>
-    <h1>Lockstep Support</h1>
-    <p>Lockstep turns your daily steps into weekly head-to-head matchups with friends.</p>
-
-    <h2>Contact</h2>
-    <p>Questions, bug reports or feedback: <a href="mailto:vatsalrami@gmail.com">vatsalrami@gmail.com</a></p>
-
-    <h2>Common questions</h2>
-    <p><strong>My steps are not showing.</strong> Open Settings, then Privacy &amp; Security, then Health, then Lockstep, and turn on Steps. Then open Lockstep so it can sync. Manually entered steps in the Health app are not counted.</p>
-    <p><strong>How do I join a league?</strong> Ask your commissioner for the invite code (it looks like FIT-ABCD), then tap "Join with a code" in the app.</p>
-    <p><strong>How do I delete my account?</strong> In the app, open Settings, then Delete account, and follow the steps. Deleting your account is permanent. See the privacy policy for what is removed.</p>
-    <p><strong>A step total looks wrong.</strong> Your league commissioner can correct a day's steps; every correction is logged and visible to the league.</p>
-
-    <h2>Privacy</h2>
-    <p><a href="privacy-policy.html">Read the Lockstep privacy policy</a></p>
+    <main>
+      <header>
+        <h1>Lockstep Support</h1>
+        <p class="meta">Last updated <time datetime="2026-10-14">2026-10-14</time></p>
+      </header>
+      <nav aria-label="Contents">
+        <ul>
+          <li><a href="#about-lockstep">About Lockstep</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#getting-started">Getting started</a></li>
+          <li><a href="#my-steps-do-not-show-up">My steps do not show up</a></li>
+          <li><a href="#steps-entered-by-hand">Steps entered by hand</a></li>
+          <li><a href="#reminders">Reminders</a></li>
+          <li><a href="#delete-your-account">Delete your account</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="about-lockstep">
+        <h2 id="about-lockstep">About Lockstep</h2>
+        <p>
+          Lockstep is an app for iPhone and Android where friends compete in weekly head-to-head
+          matchups based on their daily step counts. It is made by Vatsal Rami, an individual
+          developer.
+        </p>
+      </section>
+      <section aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <p>
+          Questions, problems or requests:
+          <a href="mailto:vatsalrami@gmail.com">vatsalrami@gmail.com</a>. We read every message and
+          reply as soon as we can.
+        </p>
+      </section>
+      <section aria-labelledby="getting-started">
+        <h2 id="getting-started">Getting started</h2>
+        <ul>
+          <li>Sign in with Apple on iPhone, or with Google on Android.</li>
+          <li>
+            Allow Lockstep to read your steps. It reads steps only and never writes anything to
+            Apple Health or Health Connect.
+          </li>
+          <li>
+            Create a private league, or join one with an invite code from a friend. A league can
+            include people on iPhone and on Android.
+          </li>
+          <li>
+            No account yet? Tap &quot;Explore a demo league&quot; on the first screen to look around
+            with example data.
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="my-steps-do-not-show-up">
+        <h2 id="my-steps-do-not-show-up">My steps do not show up</h2>
+        <ul>
+          <li>
+            <strong>iPhone:</strong> open Settings, then Privacy &amp; Security, then Health, then
+            Lockstep, and turn on Steps.
+          </li>
+          <li>
+            <strong>Android:</strong> open Health Connect, then App permissions, then Lockstep, and
+            allow Steps. Health Connect is part of Android 14 and later. On earlier versions it is a
+            separate free app from Google Play.
+          </li>
+          <li>
+            Health Connect only has steps if a phone or an app records them into it. Open the Health
+            Connect app and check that Steps shows today's count.
+          </li>
+          <li>
+            Open Lockstep and leave it open for a minute or two. The app uploads one total per
+            calendar day.
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="steps-entered-by-hand">
+        <h2 id="steps-entered-by-hand">Steps entered by hand</h2>
+        <p>
+          On iPhone, steps entered by hand in the Health app are not counted. On Android, steps
+          entered by hand are skipped where Android lets us tell, but Android cannot always tell, so
+          some may still count. Step counters on different phones and watches can also differ a
+          little. If a total looks wrong, ask your league commissioner, who can correct a day's
+          steps. Every correction is logged and visible to the league.
+        </p>
+      </section>
+      <section aria-labelledby="reminders">
+        <h2 id="reminders">Reminders</h2>
+        <p>
+          Lockstep can send a reminder on your phone. Reminders are set in the app and sent by the
+          phone itself, with no push service. If they do not arrive, check that notifications for
+          Lockstep are allowed in your phone's settings.
+        </p>
+      </section>
+      <section aria-labelledby="delete-your-account">
+        <h2 id="delete-your-account">Delete your account</h2>
+        <p>
+          In the app, open the Settings tab, tap Delete account and type DELETE to confirm. If you
+          cannot open the app, you can ask us by email. Details, and what is deleted or kept, are on
+          the <a href="delete-account.html">account deletion page</a>.
+        </p>
+      </section>
+      <section aria-labelledby="privacy">
+        <h2 id="privacy">Privacy</h2>
+        <p>
+          Read the <a href="privacy-policy.html">privacy policy</a>. In short: Lockstep shows no
+          ads, has no analytics or tracking, and shares your daily step totals only with the members
+          of the leagues you join.
+        </p>
+      </section>
+    </main>
   </body>
 </html>
